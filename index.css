@@ -1,0 +1,54 @@
+body {
+    background-color: maroon;
+}
+
+.nav {
+    background-color: rgb(0, 0, 0);
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    position: relative;
+    top: 0px;
+    transition: 500ms ease-in-out;
+}
+
+.nav a:hover {
+    background-color: maroon;
+    top: -8px;
+}
+
+h1 {
+    text-align:center;
+    color: black;
+}
+
+.gallery {
+    background-color: black;
+    display:flex;
+    flex-direction: row;
+    flex-wrap: row;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+
+.gallery img {
+    margin: 10px;
+    border-radius: 10px;
+    width: 200px;
+    transition: 800ms;
+}
+
+.gallery img:hover {
+    transform: scale(140%) rotate(10deg) translate(-10px);
+}
